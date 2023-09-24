@@ -15,11 +15,11 @@ Welcome to the traffic_sign_recognition wiki!
 11. [Contributors](#contributors)
 12. [Resources](#resources)
 
-<h2> About </h2>
+## About
 
 Welcome to the Traffic Sign Recognition Project wiki. This page provides an overview of the project's objectives, methodologies, and achievements.
 
-<h2> Project Description </h2> 
+## Project Description
 
 This project focuses on the development and evaluation of machine learning models for the recognition of traffic signs, an essential component of autonomous driving systems and road safety applications. It aim to create accurate and reliable models capable of identifying various traffic sign classes under different conditions.
 
