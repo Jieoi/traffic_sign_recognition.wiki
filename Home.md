@@ -74,6 +74,6 @@ While it may not have surpassed all existing benchmarks, the best models achieve
 
 ## Resources
 
-- [Link to GitHub Repository](https://github.com/Jieoi/traffic-sign-recognition)
-- [Documentation](https://github.com/Jieoi/traffic-sign-recognition/wiki)
+- [Link to GitHub Repository](https://github.com/Jieoi/traffic_sign_recognition)
+- [Documentation](https://github.com/Jieoi/traffic_sign_recognition/wiki)
 - [Google Drive for data storage](https://drive.google.com/drive/folders/1nViTcpc952b0ftRGqkDBFqbSEC01t0a8)
